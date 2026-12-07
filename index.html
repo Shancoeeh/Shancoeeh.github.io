@@ -1,137 +1,273 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Shashank Nagarale — Ecologist</title>
-  <meta name="description" content="Shashank Nagarale ">
-  <meta name="theme-color" content="#065f46">
-
-  <!-- Open Graph (adjust image URL after upload) -->
-  <meta property="og:title" content="Shashank Nagarale — Ecologist">
-  <meta property="og:description" content="">
-  <meta property="og:image" content="assets/images/front.jpg">
-  <meta property="og:type" content="website">
-
-  <!-- Font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-
-  <!-- Tailwind -->
-  <script src="https://cdn.tailwindcss.com" defer></script>
-
-  <style>
-    body { font-family: 'Inter', sans-serif; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shashank Nagarale | Wildlife Ecologist</title>
+<meta name="description" content="Shashank Nagarale is a wildlife ecologist at the Wildlife Institute of India working on camera-trap monitoring, spatial capture-recapture, urban ecology and human-wildlife interactions.">
+<meta name="theme-color" content="#0f2a22">
+<meta property="og:title" content="Shashank Nagarale | Wildlife Ecologist">
+<meta property="og:description" content="Camera traps, SECR, urban ecology and human-wildlife interactions.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5ef;--ink:#1c2b26;--muted:#5d6b65;--deep:#0f2a22;--green:#1f6b53;--accent:#c8772e;--card:#fff;--line:#e3dfd2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;margin:0}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(15,42,34,.92);backdrop-filter:blur(8px)}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav .brand{color:#fff;font-family:Fraunces,serif;font-weight:700;letter-spacing:.04em}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{color:#d9e6e0;font-size:.92rem}nav ul a:hover{color:#fff;text-decoration:none}
+#menu{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+.hero{position:relative;min-height:min(100vh,820px);display:flex;align-items:flex-end;color:#fff;background:#0f2a22 url(img/hero.jpg) center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,16,.35),rgba(8,20,16,.88))}
+.hero .wrap{position:relative;padding-bottom:84px;padding-top:120px}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;color:#f0b97f;font-weight:600}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);margin:12px 0 16px}
+.hero p.lead{max-width:640px;font-size:1.15rem;color:#e6efea}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;font-weight:600;font-size:.95rem;border:1.5px solid #fff;color:#fff}
+.btn.solid{background:var(--accent);border-color:var(--accent)}.btn:hover{text-decoration:none;opacity:.9}
+.stats{background:var(--deep);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-top:34px;padding-bottom:34px;text-align:center}
+.stats b{display:block;font-family:Fraunces,serif;font-size:2rem;color:#f0b97f}
+.stats span{font-size:.86rem;color:#bcd0c7}
+section{padding:84px 0}
+section.alt{background:#efece1}
+.kicker{color:var(--accent);text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:600}
+h2{font-size:2.1rem;margin:6px 0 30px}
+.about{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:start}
+.about img{width:100%;border-radius:18px;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;box-shadow:0 14px 34px rgba(15,42,34,.22)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{background:#e2efe9;color:var(--green);padding:5px 13px;border-radius:999px;font-size:.84rem;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 2px 10px rgba(15,42,34,.05)}
+.card h3{font-size:1.2rem;margin-bottom:8px}.card p{margin:0 0 10px;color:var(--muted);font-size:.96rem}
+.tag{font-size:.74rem;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);font-weight:600}
+.timeline{border-left:2px solid #c9d6cf;margin-left:8px;padding-left:28px}
+.job{position:relative;margin-bottom:34px}
+.job::before{content:"";position:absolute;left:-37px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+section.alt .job::before{border-color:#efece1}
+.job h3{font-size:1.2rem}.job .meta{color:var(--muted);font-size:.9rem;margin:2px 0 8px}
+.job ul{margin:8px 0 0;padding-left:20px;color:#33433d;font-size:.96rem}.job li{margin-bottom:5px}
+.pub{padding:16px 0;border-bottom:1px solid var(--line)}.pub:last-child{border:0}
+.pub .t{font-weight:600}.pub .s{color:var(--muted);font-size:.92rem}
+.pill{display:inline-block;font-size:.72rem;padding:2px 10px;border-radius:999px;background:#e2efe9;color:var(--green);margin-right:6px;font-weight:600}
+.pill.pending{background:#f7e6d3;color:#9a5a1b}
+.award{display:flex;gap:16px;align-items:flex-start}
+.award .ic{font-size:1.7rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.skills .card h3{font-size:1rem;color:var(--green)}
+.gallery{columns:3 260px;column-gap:16px}
+.gallery figure{margin:0 0 16px;break-inside:avoid;border-radius:14px;overflow:hidden;position:relative}
+.gallery img{width:100%;display:block}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font-size:.85rem}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.filters button{border:1.5px solid var(--green);background:transparent;color:var(--green);padding:6px 16px;border-radius:999px;font:500 .88rem Inter,sans-serif;cursor:pointer}.filters button.on{background:var(--green);color:#fff}
+.gallery figure.hide{display:none}
+.feature{display:grid;grid-template-columns:1.3fr 1fr;gap:34px;align-items:center}
+.feature img{width:100%;border-radius:16px;box-shadow:0 14px 34px rgba(15,42,34,.22)}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.links a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;color:var(--ink)}
+.links a:hover{border-color:var(--green);text-decoration:none;transform:translateY(-2px)}
+.links b{display:block;color:var(--green)}.links span{font-size:.85rem;color:var(--muted)}
+footer{background:var(--deep);color:#bcd0c7;padding:34px 0;text-align:center;font-size:.9rem}
+footer a{color:#f0b97f}
+.reveal{opacity:0;transform:translateY(18px);transition:.7s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:820px){
+ #menu{display:block}nav ul{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--deep);padding:16px 24px;gap:14px}
+ nav ul.open{display:flex}
+ .about,.feature{grid-template-columns:1fr}.about img{max-width:280px}
+ .stats .wrap{grid-template-columns:repeat(2,1fr)}
+}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
 </head>
-<body class="bg-gray-50 text-gray-800">
+<body>
+<header><div class="wrap"><nav aria-label="Main">
+ <a class="brand" href="#top">SHASHANK NAGARALE</a>
+ <button id="menu" aria-label="Toggle menu">&#9776;</button>
+ <ul id="links">
+  <li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#experience">Experience</a></li>
+  <li><a href="#publications">Publications</a></li><li><a href="#gallery">Field</a></li><li><a href="#contact">Contact</a></li>
+ </ul></nav></div></header>
 
-  <!-- Skip link for keyboard users -->
-  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-emerald-700 text-white px-3 py-2 rounded">Skip to content</a>
+<main id="top">
+<div class="hero"><div class="wrap">
+ <div class="eyebrow">Wildlife Ecologist &middot; Wildlife Institute of India</div>
+ <h1>Where wildlife meets people, I measure what happens next.</h1>
+ <p class="lead">Camera-trap monitoring, spatial capture-recapture and human-wildlife interactions at the edges of protected areas and cities, from tiger reserves to urban leopard landscapes.</p>
+ <div class="btns">
+  <a class="btn solid" href="#research">Explore my work</a>
+  <a class="btn" href="#contact">Get in touch</a>
+ </div>
+</div></div>
 
-  <!-- Header & Navigation Bar -->
-  <header class="bg-emerald-800 text-white p-4 shadow-md sticky top-0 z-50">
-    <nav class="container mx-auto flex justify-between items-center" aria-label="Main navigation" role="navigation">
-      <a href="#home" class="text-2xl font-bold">SHASHANK NAGARALE</a>
-      <ul class="flex space-x-4 md:space-x-6">
-        <li><a href="#home" class="hover:text-emerald-200 transition duration-300">Home</a></li>
-        <li><a href="#about" class="hover:text-emerald-200 transition duration-300">About</a></li>
-        <li><a href="#research" class="hover:text-emerald-200 transition duration-300">Research</a></li>
-        <li><a href="#gallery" class="hover:text-emerald-200 transition duration-300">Gallery</a></li>
-        <li><a href="#contact" class="hover:text-emerald-200 transition duration-300">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<div class="stats"><div class="wrap">
+ <div><b>4+</b><span>years of field research</span></div>
+ <div><b>~1,300</b><span>camera traps coordinated, Tadoba</span></div>
+ <div><b>29.5</b><span>leopards / 100 km&sup2; estimated, SGNP (SECR)</span></div>
+ <div><b>2</b><span>conference awards</span></div>
+</div></div>
 
-  <!-- Main Content -->
-  <main id="main-content" class="container mx-auto mt-8 p-4">
+<section id="about"><div class="wrap">
+ <div class="about reveal">
+  <img src="img/photo07.jpg" alt="Shashank Nagarale with a camera and telephoto lens in the field">
+  <div>
+   <div class="kicker">About</div>
+   <h2>Technology and ecology, for coexistence</h2>
+   <p>I am a wildlife ecologist with over four years of field research in mammalian ecology. My work combines large-scale camera-trap arrays, invasive and non-invasive sampling, and quantitative modelling to answer practical conservation questions, especially around human-wildlife interactions at the interface of protected and urban landscapes.</p>
+   <p>I completed my M.Sc. in Biological Sciences at the Wildlife Institute of India (WII) and the Academy of Scientific &amp; Innovative Research (CGPA 8.23/10, Government of India full fellowship). I now work as a Junior Research Fellow at WII, where I coordinated the All India Tiger Estimation for Tadoba Andhari Tiger Reserve. I am keen to work on urban ecology projects.</p>
+   <div class="chips">
+    <span class="chip">Camera trapping</span><span class="chip">SECR</span><span class="chip">Urban ecology</span>
+    <span class="chip">Human-wildlife interactions</span><span class="chip">R</span><span class="chip">ArcGIS Pro / QGIS</span><span class="chip">Computer vision for species ID</span>
+   </div>
+  </div>
+ </div>
+</div></section>
 
-    <!-- Hero -->
-    <section id="home" class="text-center mb-16">
-      <h1 class="text-4xl md:text-6xl font-bold text-emerald-700 mb-4">Exploring Human-Wildlife Connections</h1>
-      <p class="text-xl text-gray-600 mb-8">Human-wildlife interactions | Wildlife Tech | Urban ecology | Mammalian biology</p>
+<section id="research" class="alt"><div class="wrap">
+ <div class="kicker">Research</div><h2>Selected projects</h2>
+ <div class="grid">
+  <article class="card reveal"><div class="tag">M.Sc. dissertation &middot; Rajaji Tiger Reserve</div>
+   <h3>Mammals and garbage dumps</h3>
+   <p>Quantified visitation patterns and species associations at anthropogenic food subsidies, and the traits that drive exploitation.</p>
+   <p>Used co-occurrence event analysis and time-spent methods in R to estimate contact rates among wild mammals, livestock and humans, highlighting zoonotic transmission risk. Won Best Speed Talk (ICC 2025) and Outstanding Poster (SCCS 2024).</p></article>
+  <article class="card reveal"><div class="tag">Sanjay Gandhi National Park</div>
+   <h3>Urban leopards and infrastructure</h3>
+   <p>Applied SECR to estimate leopard density at 29.5 individuals per 100 km&sup2; (minimum 44 individuals), a baseline for infrastructure impact assessment.</p>
+   <p>Designed a 120-camera mammal survey, analysed activity with kernel density estimation, ran flight-distance experiments on ungulates and set vegetation baselines.</p></article>
+  <article class="card reveal"><div class="tag">Tadoba Andhari Tiger Reserve</div>
+   <h3>Long-term tiger, co-predator and prey monitoring</h3>
+   <p>Coordinated ~1,300 camera traps over ~680 sq. miles for SCR density estimation, combined with line transects and faecal sampling for genetics and diet.</p>
+   <p>Currently building computer-vision workflows to identify individual tigers and leopards from flank patterns in camera-trap images.</p></article>
+  <article class="card reveal"><div class="tag">Rajaji Tiger Reserve</div>
+   <h3>Estimating Asian elephant populations</h3>
+   <p>Deployed and calibrated ~1,000 camera traps over ~221 sq. miles to compare Group SECR, resource-based capture-recapture and camera-trap distance sampling (REM).</p></article>
+ </div>
+</div></section>
 
-      <!-- Responsive hero image: replace file names with your actual images in assets/images/ -->
-      <picture>
-        <!-- Example sources; generate sizes/versions for best results -->
-        <source srcset="assets/images/front-1600.jpg 1600w, assets/images/front-1200.jpg 1200w, assets/images/front-800.jpg 800w" sizes="(min-width:1024px) 1200px, 100vw" />
-        <img src="assets/images/front.jpg" alt="Shashank in the field conducting ecological research" class="w-full max-w-5xl mx-auto rounded-lg shadow-xl object-cover h-64 md:h-[500px]" loading="eager">
-      </picture>
-    </section>
+<section id="experience"><div class="wrap">
+ <div class="kicker">Experience &amp; education</div><h2>Path so far</h2>
+ <div class="timeline">
+  <div class="job reveal"><h3>Junior Research Fellow</h3><div class="meta">Wildlife Institute of India &middot; May 2024 &ndash; Present</div>
+   <ul><li>Coordinated the All India Tiger Estimation for Tadoba Andhari Tiger Reserve (~1,300 camera traps, ~680 sq. miles).</li>
+   <li>Estimated tiger and ungulate densities and the status of co-predators using camera-trap grids and line transects.</li>
+   <li>Ran a capacity-building workshop for forest staff on camera-trap protocols and national tiger estimation.</li>
+   <li>Led assessments for chemical capture of honey badgers and took part in the capture of dhole (n=4).</li></ul></div>
+  <div class="job reveal"><h3>M.Sc. Biological Sciences</h3><div class="meta">Wildlife Institute of India &amp; AcSIR &middot; Aug 2024 &middot; CGPA 8.23/10 &middot; Government of India full fellowship</div>
+   <ul><li>Dissertation: mammalian associations with garbage dumps around Rajaji Tiger Reserve (Dec 2023 &ndash; May 2024).</li></ul></div>
+  <div class="job reveal"><h3>Researcher</h3><div class="meta">Wildlife &amp; Environment Conservation Society, Amravati &middot; Jan &ndash; Jun 2021</div>
+   <ul><li>Documented a 90% ground-nest failure rate of wetland birds at Malkhed Lake linked to unregulated sand mining.</li></ul></div>
+  <div class="job reveal"><h3>B.Sc.</h3><div class="meta">Sant Gadge Baba Amravati University &middot; May 2022 &middot; 88.07% &middot; Gold Medal &middot; INSPIRE Fellowship</div></div>
+ </div>
+</div></section>
 
-    <!-- About -->
-    <section id="about" class="mb-16 p-8 bg-white rounded-lg shadow-lg scroll-mt-20">
-      <h2 class="text-3xl font-bold text-emerald-700 mb-6 text-center">About Me</h2>
-      <div class="flex flex-col md:flex-row items-center md:space-x-8">
-        <img src="assets/images/profile.jpg" alt="Photo of Shashank Nagarale" class="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover shadow-md mb-6 md:mb-0 flex-shrink-0" loading="lazy">
+<section id="publications" class="alt"><div class="wrap">
+ <div class="kicker">Publications</div><h2>Papers, reports and talks</h2>
+ <div class="card reveal">
+  <div class="pub"><span class="pill">Peer-reviewed</span><div class="t">What defines the groupwise compositional turnover of Eurasian <i>Phylloscopus</i> warblers? Insights from zeta (&zeta;) diversity and MS-GDM</div><div class="s">Journal of Biogeography, 2024 &middot; <a href="https://doi.org/10.1111/jbi.15060">doi:10.1111/jbi.15060</a></div></div>
+  <div class="pub"><span class="pill">Peer-reviewed</span><div class="t">Improved detection and classification of cryptic <i>Phylloscopus</i> warblers with integrated computer vision and deep learning methods</div><div class="s">2024 &middot; <a href="https://doi.org/10.63033/JWLS.GGIG1171">doi:10.63033/JWLS.GGIG1171</a></div></div>
+  <div class="pub"><span class="pill">Peer-reviewed</span><div class="t">Breeding biology of some wetland birds in Malkhed Lake &amp; Chhatri Lake of Amravati, Maharashtra</div><div class="s">Prithivya, 2023</div></div>
+  <div class="pub"><span class="pill pending">Submitted</span><div class="t">Cue for dominance? Visuo-chemical communication in males of Sambar (<i>Rusa unicolor</i>) in subtropical forests of India</div><div class="s">Journal of Threatened Taxa</div></div>
+  <div class="pub"><span class="pill pending">In prep</span><div class="t">Towards synanthropism: responses of select mammals to garbage sites around Rajaji Tiger Reserve, Uttarakhand</div></div>
+  <div class="pub"><span class="pill pending">In prep</span><div class="t">Anthropogenic food subsidies in protected area peripheries increase chances of zoonotic transmission: insights from time-spent and co-occurrences</div></div>
+  <div class="pub"><span class="pill">Report</span><div class="t">Status of Tigers, Co-predators and Prey in Tadoba-Andhari Tiger Reserve, 2024</div><div class="s">Wildlife Institute of India with Maharashtra Forest Department &middot; <a href="https://mytadoba.mahaforest.gov.in/frontend/assets/img/pdf/research/TATR%20Phase%20IV%202024.pdf">PDF</a></div></div>
+ </div>
+ <p style="margin-top:18px">More on <a href="https://scholar.google.com/citations?hl=en&user=xcXk0k4AAAAJ">Google Scholar</a> and <a href="https://www.researchgate.net/profile/Shashank-Nagarale/research">ResearchGate</a>.</p>
 
-        <div class="text-lg text-gray-700 space-y-4">
-          <p>Hello! I'm an ecologist with a passion for understanding the complex relationships within boreal forests and their response to environmental change. My work focuses on human–wildlife interactions and mammalian biology.</p>
-          <p>I completed my Ph.D. at [Your University] and currently work as a post-doctoral researcher at [Your Institution]. My goal is to produce research that informs effective conservation strategies and promotes biodiversity.</p>
+ <h2 style="margin-top:56px">Awards &amp; talks</h2>
+ <div class="grid">
+  <div class="card award reveal"><div class="ic">&#127942;</div><div><h3>Best Speed Talk</h3><p>Indian Conservation Conference, Dehradun, June 2025. "Dumping fear and building interactions: food subsidies increase encounters of wild ungulates with livestock and other species."</p></div></div>
+  <div class="card award reveal"><div class="ic">&#127941;</div><div><h3>Outstanding Poster</h3><p>Student Conference on Conservation Science, Bangalore, October 2024. "Trash talk: mammals' response to garbage sites around Rajaji National Park, Uttarakhand."</p></div></div>
+  <div class="card award reveal"><div class="ic">&#128038;</div><div><h3>Maharashtra Birdwatchers' Conference</h3><p>34th conference, Solapur, March 2020. "Breeding of some ground-nesting water birds."</p></div></div>
+ </div>
+</div></section>
 
-          <a href="My_CV.pdf" class="inline-block bg-emerald-700 text-white font-bold py-2 px-6 rounded-lg hover:bg-emerald-800 transition duration-300 shadow" download>
-            Download My CV (PDF)
-          </a>
-        </div>
-      </div>
-    </section>
+<section id="skills"><div class="wrap">
+ <div class="kicker">Toolkit</div><h2>Skills</h2>
+ <div class="skills">
+  <div class="card reveal"><h3>Field methods</h3><p>Large-scale camera trapping, live trapping, line transects, faecal sampling, sign surveys, vegetation plots, flight-distance experiments, chemical-capture support.</p></div>
+  <div class="card reveal"><h3>Population modelling</h3><p>SECR, Group SECR, resource-based capture-recapture, camera-trap distance sampling (REM), demographic and occupancy models.</p></div>
+  <div class="card reveal"><h3>Quantitative</h3><p>R for data cleaning, analysis and visualisation; basic Python; deep learning and computer vision for species and individual ID.</p></div>
+  <div class="card reveal"><h3>Geospatial</h3><p>ArcGIS Pro, QGIS and basic Google Earth Engine.</p></div>
+ </div>
+</div></section>
 
-    <!-- Research -->
-    <section id="research" class="mb-16 p-8 bg-emerald-50 rounded-lg shadow-lg scroll-mt-20">
-      <h2 class="text-3xl font-bold text-emerald-700 mb-6 text-center">Research & Publications</h2>
+<section id="gallery" class="alt"><div class="wrap">
+ <div class="kicker">Field</div><h2>Photography from the field</h2>
+ <div class="feature reveal" style="margin-bottom:34px">
+  <img src="img/leopard.jpg" alt="Leopard and sambar at a waterhole with a camera trap strapped to the tree" loading="lazy">
+  <div><h3 style="font-size:1.5rem;margin-bottom:10px">Camera traps meet the wild</h3><p style="color:var(--muted)">A leopard and sambar at a waterhole, with a camera trap strapped to the tree. The same arrays, run at scale, underpin my density and interaction studies.</p></div>
+ </div>
+ <div class="filters" role="group" aria-label="Filter photos">
+  <button class="on" data-f="all">All</button><button data-f="bigcats">Big cats</button><button data-f="human">People &amp; wildlife</button><button data-f="wild">Wildlife</button><button data-f="field">In the field</button>
+ </div>
+ <div class="gallery">
+  <figure class="reveal" data-cat="bigcats"><img src="img/tiger/tiger-eyes.jpg" alt="Tiger" loading="lazy"><figcaption>Tiger</figcaption></figure>
+  <figure class="reveal" data-cat="bigcats"><img src="img/tiger/leopard-night.jpg" alt="Leopard, Sanjay Gandhi National Park" loading="lazy"><figcaption>Leopard, Sanjay Gandhi National Park</figcaption></figure>
+  <figure class="reveal" data-cat="bigcats"><img src="img/tiger/leopard-sgnp.jpg" alt="Leopard, Sanjay Gandhi National Park" loading="lazy"><figcaption>Leopard, Sanjay Gandhi National Park</figcaption></figure>
+  <figure class="reveal" data-cat="bigcats"><img src="img/tiger/leopard-forest.jpg" alt="Leopard in the undergrowth" loading="lazy"><figcaption>Leopard in the undergrowth</figcaption></figure>
+  <figure class="reveal" data-cat="bigcats"><img src="img/tiger/leopard-face.jpg" alt="Leopard portrait" loading="lazy"><figcaption>Leopard portrait</figcaption></figure>
+  <figure class="reveal" data-cat="human"><img src="img/tiger/chital-dump.jpg" alt="Chital at a garbage dump, camera-trap image" loading="lazy"><figcaption>Chital at a garbage dump, camera-trap image</figcaption></figure>
+  <figure class="reveal" data-cat="human"><img src="img/tiger/elephant-jeep.jpg" alt="Asian elephant beside a vehicle, Rajaji Tiger Reserve" loading="lazy"><figcaption>Asian elephant beside a vehicle, Rajaji Tiger Reserve</figcaption></figure>
+  <figure class="reveal" data-cat="human"><img src="img/tiger/chital-town.jpg" alt="Chital by a town boundary" loading="lazy"><figcaption>Chital by a town boundary</figcaption></figure>
+  <figure class="reveal" data-cat="human"><img src="img/tiger/chital-road.jpg" alt="Chital crossing a forest road" loading="lazy"><figcaption>Chital crossing a forest road</figcaption></figure>
+  <figure class="reveal" data-cat="human"><img src="img/tiger/road.jpg" alt="Sambar and a night commuter, Haridwar" loading="lazy"><figcaption>Sambar and a night commuter, Haridwar</figcaption></figure>
+  <figure class="reveal" data-cat="wild"><img src="img/tiger/dhole.jpg" alt="Dhole" loading="lazy"><figcaption>Dhole</figcaption></figure>
+  <figure class="reveal" data-cat="wild"><img src="img/tiger/sloth-bear.jpg" alt="Sloth bear" loading="lazy"><figcaption>Sloth bear</figcaption></figure>
+  <figure class="reveal" data-cat="wild"><img src="img/tiger/hornbill.jpg" alt="Hornbills" loading="lazy"><figcaption>Hornbills</figcaption></figure>
+  <figure class="reveal" data-cat="wild"><img src="img/tiger/elephant-calf.jpg" alt="Elephant calf" loading="lazy"><figcaption>Elephant calf</figcaption></figure>
+  <figure class="reveal" data-cat="wild"><img src="img/tiger/eagle-nest.jpg" alt="Bonelli's eagle nest, Dnyanganga WLS" loading="lazy"><figcaption>Bonelli's eagle nest, Dnyanganga WLS</figcaption></figure>
+  <figure class="reveal" data-cat="wild"><img src="img/tiger/tahr.jpg" alt="Himalayan tahr, Kedarnath WLS" loading="lazy"><figcaption>Himalayan tahr, Kedarnath WLS</figcaption></figure>
+  <figure class="reveal" data-cat="wild"><img src="img/tiger/jackal.jpg" alt="Golden jackal" loading="lazy"><figcaption>Golden jackal</figcaption></figure>
+  <figure class="reveal" data-cat="wild"><img src="img/tiger/ridley.jpg" alt="Olive ridley turtle" loading="lazy"><figcaption>Olive ridley turtle</figcaption></figure>
+  <figure class="reveal" data-cat="wild"><img src="img/tiger/stork.jpg" alt="Stork" loading="lazy"><figcaption>Stork</figcaption></figure>
+  <figure class="reveal" data-cat="wild"><img src="img/tiger/mallard.jpg" alt="Mallard at dawn" loading="lazy"><figcaption>Mallard at dawn</figcaption></figure>
+  <figure class="reveal" data-cat="field"><img src="img/tiger/fieldwork.jpg" alt="Fieldwork in the dry deciduous forest" loading="lazy"><figcaption>Fieldwork in the dry deciduous forest</figcaption></figure>
+  <figure class="reveal" data-cat="field"><img src="img/photo04.jpg" alt="Servicing a camera trap" loading="lazy"><figcaption>Servicing a camera trap</figcaption></figure>
+  <figure class="reveal" data-cat="field"><img src="img/photo05.jpg" alt="Presenting at the Indian Conservation Conference, 2025" loading="lazy"><figcaption>Presenting at the Indian Conservation Conference, 2025</figcaption></figure>
+  <figure class="reveal" data-cat="field"><img src="img/tiger/lake.jpg" alt="Survey stop by a mountain lake" loading="lazy"><figcaption>Survey stop by a mountain lake</figcaption></figure>
+  <figure class="reveal" data-cat="field"><img src="img/tiger/valley.jpg" alt="High-altitude valley" loading="lazy"><figcaption>High-altitude valley</figcaption></figure>
+  <figure class="reveal" data-cat="field"><img src="img/tiger/rain.jpg" alt="Fieldwork in the rain" loading="lazy"><figcaption>Fieldwork in the rain</figcaption></figure>
+  <figure class="reveal" data-cat="field"><img src="img/photo03.jpg" alt="With the WII community" loading="lazy"><figcaption>With the WII community</figcaption></figure>
+ </div>
+</div></section>
 
-      <ul class="space-y-6 text-gray-700">
-        <li class="p-4 bg-white rounded-md shadow">
-          <h3 class="font-bold text-lg text-emerald-600">Featured Publication</h3>
-          <p class="italic">Nagarale, S., Smith, A. (2024). The Impact of Rising Temperatures on Alpine Flora. <span class="font-semibold not-italic">Journal of Ecology, 112</span>(5), 1234–1245.</p>
-        </li>
+<section id="contact"><div class="wrap">
+ <div class="kicker">Connect</div><h2>Let's talk about wildlife and cities</h2>
+ <p style="max-width:640px">I am open to collaborations, research opportunities and conversations on urban ecology, camera-trap science and human-wildlife coexistence.</p>
+ <div class="links reveal" style="margin-top:26px">
+  <a href="mailto:shashanag27@gmail.com"><b>Email</b><span>shashanag27@gmail.com</span></a>
+  <a href="https://www.linkedin.com/in/shashank-nagarale/"><b>LinkedIn</b><span>shashank-nagarale</span></a>
+  <a href="https://scholar.google.com/citations?hl=en&user=xcXk0k4AAAAJ"><b>Google Scholar</b><span>Publications and citations</span></a>
+  <a href="https://www.researchgate.net/profile/Shashank-Nagarale/research"><b>ResearchGate</b><span>Research outputs</span></a>
+  <a href="https://github.com/Shancoeeh"><b>GitHub</b><span>Shancoeeh</span></a>
+ </div>
+ <h2 style="margin-top:56px;font-size:1.5rem">Affiliations</h2>
+ <div class="links reveal">
+  <a href="https://wii.gov.in/animal-ecology-and-conservation-biology"><b>Dept. of Animal Ecology &amp; Conservation Biology</b><span>Wildlife Institute of India</span></a>
+  <a href="https://x.com/bhlab_india"><b>BH Lab (@bhlab_india)</b><span>Lab updates on X</span></a>
+ </div>
+</div></section>
+</main>
 
-        <li class="p-4 bg-white rounded-md shadow">
-          <h3 class="font-bold text-lg text-emerald-600">Current Project</h3>
-          <p>Investigating the role of keystone predators in maintaining river ecosystem health in the Pacific Northwest.</p>
-        </li>
+<footer><div class="wrap">&copy; <span id="y"></span> Shashank Nagarale &middot; Photographs by Shashank Nagarale</div></footer>
 
-        <li class="p-4 bg-white rounded-md shadow">
-          <h3 class="font-bold text-lg text-emerald-600">Conference Presentation</h3>
-          <p>The "Silent Forest": Pollinator Network Collapse (2023). Presented at the International Ecology Symposium.</p>
-        </li>
-      </ul>
-    </section>
-
-    <!-- Gallery -->
-    <section id="gallery" class="mb-16 p-8 bg-white rounded-lg shadow-lg scroll-mt-20">
-      <h2 class="text-3xl font-bold text-emerald-700 mb-6 text-center">Fieldwork Gallery</h2>
-      <p class="text-center text-gray-600 mb-8">A glimpse into my work in the field.</p>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-        <img src="assets/images/forest-canopy.jpg" alt="Forest canopy sampling" class="w-full h-64 object-cover rounded-lg shadow-md hover:scale-105 transition-transform duration-300" loading="lazy">
-        <img src="assets/images/river-sampling.jpg" alt="River sampling with equipment" class="w-full h-64 object-cover rounded-lg shadow-md hover:scale-105 transition-transform duration-300" loading="lazy">
-        <img src="assets/images/mountain-flora.jpg" alt="Mountain flora survey" class="w-full h-64 object-cover rounded-lg shadow-md hover:scale-105 transition-transform duration-300" loading="lazy">
-        <img src="assets/images/wildlife-sighting.jpg" alt="Wildlife sighting in field" class="w-full h-64 object-cover rounded-lg shadow-md hover:scale-105 transition-transform duration-300" loading="lazy">
-        <img src="assets/images/team-photo.jpg" alt="Field team photo" class="w-full h-64 object-cover rounded-lg shadow-md hover:scale-105 transition-transform duration-300" loading="lazy">
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="mb-16 p-8 bg-emerald-50 rounded-lg shadow-lg text-center scroll-mt-20">
-      <h2 class="text-3xl font-bold text-emerald-700 mb-6">Get in Touch</h2>
-      <p class="text-lg text-gray-700 mb-4">I'm always open to discussing research, collaboration, or speaking opportunities.</p>
-
-      <p class="text-xl font-semibold">
-        Email: <a href="mailto:shashanag27@gmail.com" class="text-emerald-600 hover:underline">shashanag27@gmail.com</a>
-      </p>
-      <p class="text-xl font-semibold mt-2">
-        LinkedIn:
-        <a href="https://www.linkedin.com/in/shashank-nagarale-a1972721b/" class="text-emerald-600 hover:underline" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/shashank-nagarale-a1972721b/</a>
-      </p>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="bg-emerald-900 text-gray-300 p-6 text-center">
-    <p>&copy; 2025 Shashank Nagarale. All rights reserved.</p>
-    <p class="text-sm">Made with GitHub Pages & Tailwind CSS</p>
-  </footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const ul=document.getElementById('links');
+document.getElementById('menu').onclick=()=>ul.classList.toggle('open');
+ul.querySelectorAll('a').forEach(a=>a.onclick=()=>ul.classList.remove('open'));
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.gallery figure').forEach(f=>f.classList.toggle('hide',b.dataset.f!=='all'&&f.dataset.cat!==b.dataset.f))});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
